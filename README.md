@@ -24,7 +24,6 @@ The project includes the firmware, mechanical design, PCB design, schematic, and
 | `A` | Steer left |
 | `D` | Steer right |
 | `Space` | Speed boost |
-| `W + S` | Stop |
 
 ## Project Gallery
 
@@ -46,7 +45,7 @@ PC application used for FPV viewing and remote keyboard control.
 
 ![3D robot model](images/modelo_3d.jpeg)
 
-[View the 3D model on GrabCAD](GRABCAD_LINK)
+[View the 3D model on GrabCAD](https://grabcad.com/library/fpv-ackerman-robot-1)
 
 ### Electronics
 
