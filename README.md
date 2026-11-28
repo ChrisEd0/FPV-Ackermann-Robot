@@ -29,7 +29,7 @@ The project includes the firmware, mechanical design, PCB design, schematic, and
 
 ### Real Robot
 
-Photograph of the assembled robotic platform.
+The robot chassis and structural components are 3D printed, assembled using M3 and M4 screws.
 
 ![Real robot](images/real.jpeg)
 
@@ -42,6 +42,7 @@ PC application used for FPV viewing and remote keyboard control.
 ### Mechanical Design
 
 3D CAD model of the robot assembly.
+The 3D model is designed for FDM 3D printing using PETG filament and is compatible with printers featuring a 230 × 230 mm build area.
 
 ![3D robot model](images/modelo_3d.jpeg)
 
@@ -63,7 +64,5 @@ PC application used for FPV viewing and remote keyboard control.
 
 
 
-## Author
 
-Designed and developed as a robotics project integrating mechanical design, electronics, embedded programming, PCB development, and Python-based remote control.
 
